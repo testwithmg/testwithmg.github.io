@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | Mahaguru V</title>
+    <meta name="description" content="Key QA, Security, API, Voice AI, and Performance Testing projects by Mahaguru V.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ice: '#e3eaf5',
+                        icecard: '#dae3f3',
+                        iceborder: '#b9c7e3',
+                        ink: '#0d1117',
+                        bodyink: '#1e2430',
+                        mustard: '#f3b73f',
+                        leaf: '#4e9f6e',
+                        leafdark: '#2e7d4f',
+                        coral: '#e63956'
+                    },
+                    fontFamily: {
+                        display: ['Fredoka', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans text-ink bg-ice min-h-screen flex flex-col antialiased">
+
+<header class="sticky top-0 z-50 h-[70px] bg-ice/90 backdrop-blur-md border-b border-iceborder">
+    <div class="max-w-[1140px] mx-auto px-6 h-full flex items-center justify-between gap-4">
+        <a href="index.html" class="inline-flex items-center gap-2.5 font-display font-bold text-lg tracking-tight text-ink">
+            <span class="w-3.5 h-3.5 rounded-full bg-mustard border-2 border-ink inline-block"></span>
+            <span>Mahaguru V</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary">
+            <a href="index.html" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold text-bodyink hover:bg-icecard transition">Home</a>
+            <a href="about.html" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold text-bodyink hover:bg-icecard transition">About</a>
+            <a href="resume.html" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold text-bodyink hover:bg-icecard transition">Experience</a>
+            <a href="projects.html" aria-current="page" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold bg-mustard text-ink border-2 border-ink">Projects</a>
+            <a href="testimonials.html" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold text-bodyink hover:bg-icecard transition">Testimonials</a>
+            <a href="contact.html" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold text-bodyink hover:bg-icecard transition">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+            <a href="contact.html" class="hidden lg:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-coral text-white font-display text-xs font-bold tracking-wide uppercase btn-3d">Contact Me</a>
+            <button id="navToggle" class="lg:hidden w-10 h-10 rounded-xl border-2 border-ink bg-white text-ink flex flex-col items-center justify-center gap-1.5" aria-label="Open menu" aria-controls="mobileDrawer" aria-expanded="false">
+                <span class="w-4 h-0.5 bg-current rounded"></span><span class="w-4 h-0.5 bg-current rounded"></span><span class="w-4 h-0.5 bg-current rounded"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<div id="mobileDrawer" class="hidden fixed top-[70px] left-0 right-0 bg-ice border-b-2 border-iceborder px-6 py-4 shadow-xl z-40 flex-col gap-1.5">
+    <a href="index.html" class="px-4 py-2 rounded-xl font-display text-sm font-semibold text-bodyink">Home</a>
+    <a href="about.html" class="px-4 py-2 rounded-xl font-display text-sm font-semibold text-bodyink">About</a>
+    <a href="resume.html" class="px-4 py-2 rounded-xl font-display text-sm font-semibold text-bodyink">Experience</a>
+    <a href="projects.html" aria-current="page" class="px-4 py-2 rounded-xl font-display text-sm font-semibold bg-mustard border-2 border-ink text-ink">Projects</a>
+    <a href="testimonials.html" class="px-4 py-2 rounded-xl font-display text-sm font-semibold text-bodyink">Testimonials</a>
+    <a href="contact.html" class="px-4 py-2 rounded-xl font-display text-sm font-semibold text-bodyink">Contact</a>
+</div>
+
+<main class="flex-1 py-12">
+    <div class="max-w-[1140px] mx-auto px-6">
+        <!-- Hero Split with AI-Illustrated Projects Character -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-10">
+            <div class="lg:col-span-7">
+                <h1 class="font-display font-bold text-4xl sm:text-5xl text-ink">Professional Projects</h1>
+                <p class="mt-3 text-bodyink text-base leading-relaxed max-w-xl">
+                    12 production QA, Security, API, Voice-AI, and Performance Testing engagements. Filter by domain below and click any card to inspect the full test breakdown.
+                </p>
+
+                <div class="mt-6 flex flex-wrap gap-2" data-filter-group data-filter-target=".project-item">
+                    <button type="button" class="filter-pill active px-4 py-2 rounded-full border-2 border-iceborder bg-white text-bodyink font-display text-xs font-bold uppercase cursor-pointer transition" data-filter="all">All (12)</button>
+                    <button type="button" class="filter-pill px-4 py-2 rounded-full border-2 border-iceborder bg-white text-bodyink font-display text-xs font-bold uppercase cursor-pointer transition" data-filter="ai">Voice AI</button>
+                    <button type="button" class="filter-pill px-4 py-2 rounded-full border-2 border-iceborder bg-white text-bodyink font-display text-xs font-bold uppercase cursor-pointer transition" data-filter="security">Security</button>
+                    <button type="button" class="filter-pill px-4 py-2 rounded-full border-2 border-iceborder bg-white text-bodyink font-display text-xs font-bold uppercase cursor-pointer transition" data-filter="api">API</button>
+                    <button type="button" class="filter-pill px-4 py-2 rounded-full border-2 border-iceborder bg-white text-bodyink font-display text-xs font-bold uppercase cursor-pointer transition" data-filter="performance">Performance</button>
+                    <button type="button" class="filter-pill px-4 py-2 rounded-full border-2 border-iceborder bg-white text-bodyink font-display text-xs font-bold uppercase cursor-pointer transition" data-filter="mobile">Mobile</button>
+                    <button type="button" class="filter-pill px-4 py-2 rounded-full border-2 border-iceborder bg-white text-bodyink font-display text-xs font-bold uppercase cursor-pointer transition" data-filter="web">Web</button>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="w-full max-w-[440px]">
+                    <img src="images/char-projects-audit.png" alt="Mahaguru V — QA Audit &amp; Projects Character" class="char-blend w-full h-auto block">
+                </div>
+            </div>
+        </div>
+
+        <!-- Clean, Compact 3-Column Project Cards (Full Bullets Open in Modal) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="ai security api web">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">Power Connect</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Pinellas County Utilities &bull; Voice AI</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-mustard border border-ink text-ink text-[11px] font-bold whitespace-nowrap">Voice AI</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        Playwright + WebAudio Voice-AI red-teaming &amp; 5-level aggressive caller simulator with token optimization (12,095 &rarr; 8,000).
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">126 scenarios</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">69 unit tests</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Engineered a Playwright + WebAudio automation runner conducting live multi-turn voice conversations with a Vapi-powered utility assistant, capturing per-turn .mp3/.webm audio, DOM states, and screenshots.</li>
+                    <li>Built a dynamic Groq-powered caller persona engine across 126 scenarios (real-call replays, bilingual EN/ES, group interruptions, and a 5-level aggression scale) with a 7-way intent classifier and anti-mirroring filters.</li>
+                    <li>Created a dual evaluation framework: an Assistant Compliance &amp; Security Evaluator (regex + LLM-as-a-Judge for PII leaks, hallucinated tickets/ETAs, prompt injection, IDOR, and SOP routing) and a 7-Criteria Caller Naturalness Evaluator.</li>
+                    <li>Optimized runtime prompt injection from ~12,095 to ~8,000 tokens with multi-key/multi-model Groq failover, integrated into a React/FastAPI dashboard with live log streaming and HTML/JSON reports.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="security api mobile">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">TeleMEDix</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Healthcare &amp; Telehealth</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-coral border border-ink text-white text-[11px] font-bold whitespace-nowrap">Mobile &amp; API</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        Burp Suite, OWASP ZAP &amp; static APK security audit across 15+ REST controllers, plus Appium/TestNG automation.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">15+ controllers</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">100+ defects</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested a telehealth mobile app and its REST API (15+ controllers), tracking 100+ defects across functional, UI and security areas.</li>
+                    <li>Security tested the API with Burp Suite and OWASP ZAP, finding critical authorization flaws: unauthenticated admin endpoints, IDOR and cross-account exposure of clinical/PHI data.</li>
+                    <li>Performed static APK analysis (manifest, permissions, signing, TLS pinning, exported components), finding hardcoded credentials, missing FLAG_SECURE and improper storage sandboxing.</li>
+                    <li>Built Appium/TestNG UI automation (Java, Page Object Model) for login, onboarding and core patient/provider workflows.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="security api performance web">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">Addvelinc</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Healthcare Management Platform</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-leaf border border-ink text-white text-[11px] font-bold whitespace-nowrap">Web</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        EMR/EHR web workflows, PHI API authorization checks, and JMeter load testing cutting p95 latency from 1,850 ms to 380 ms.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">7 bottlenecks</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">380 ms p95</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested clinical and administrative web workflows: EMR/EHR, doctor scheduling, ward allocation, prescription generation, ambulance dispatch and medical supply tracking.</li>
+                    <li>Verified role-based access to PHI and tested patient-data APIs for unauthorized access (IDOR/BOLA), ensuring PHI was not exposed in API error responses or logs.</li>
+                    <li>Load tested key patient and scheduling APIs with JMeter, identifying 7 bottlenecks and improving p95 response time from 1,850 ms to 380 ms at 1,200 concurrent users.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="security api mobile">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">DAAA</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Senior Care Management</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-leaf border border-ink text-white text-[11px] font-bold whitespace-nowrap">Mobile</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        iOS/Android senior healthcare QA: closed 38 PHI/access-control defects (11 High/Critical) and reduced leakage by 32%.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">38 PHI defects</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">-32% leakage</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested mobile senior healthcare workflows across iOS and Android for doctors, nurses, admins and caregivers.</li>
+                    <li>Verified role-based PHI visibility, lower-privilege token boundaries, and client-side storage security so patient data stayed protected.</li>
+                    <li>Helped uncover 38 access-control and PHI exposure defects (11 High or Critical) before release and reduced production defect leakage by 32% over 6 releases.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="security api performance mobile web">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">Actavivo</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Sports &amp; Team Communication</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-mustard border border-ink text-ink text-[11px] font-bold whitespace-nowrap">Web &amp; Mobile</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        Tracked 2,000+ bugs across real-time messaging &amp; live scoring, 14 RBAC defects, and JMeter load at 2,500 users.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">2,000+ bugs</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">2,500 users</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested real-time messaging, event scheduling, RSVP notifications, live scoring, streaming and file sharing, identifying and tracking 2,000+ defects across web and mobile.</li>
+                    <li>Verified user hierarchies, permission boundaries and roster access controls, finding 14 permission defects where users could view or edit teams, rosters or family members outside their role.</li>
+                    <li>Load tested messaging and live-scoring APIs with JMeter at 2,500 concurrent users, keeping p95 response time under 450 ms.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="web mobile">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">GearGiver</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Sports Equipment Sharing</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-mustard border border-ink text-ink text-[11px] font-bold whitespace-nowrap">Web &amp; Mobile</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        Free sports gear sharing (parcel-fee-only) across Web Admin Portal and Mobile App with 400+ defects tracked.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">400+ defects</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">Admin Portal</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested a community sports-equipment sharing platform where donors list free gear and recipients pay only the parcel shipping fee.</li>
+                    <li>Validated end-to-end workflows across both the Web Admin Portal (full platform control, listings, user/order moderation, and parcel fee handling) and the Mobile application.</li>
+                    <li>Identified and tracked 400+ functional, UI, and workflow defects across both web and mobile platforms.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="ai api mobile">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">Spark App</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Social &amp; Collaboration Community</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-coral border border-ink text-white text-[11px] font-bold whitespace-nowrap">Mobile &amp; AI</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        LinkedIn-style collaboration app: validated REST APIs, mobile UI, AI onboarding prompts, and WebSockets.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">WebSockets</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">AI Onboarding</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested a LinkedIn-style social community mobile application for discovering peers with shared interests and collaborating on projects.</li>
+                    <li>Validated REST APIs, AI-driven onboarding flows, and mobile UI/functional issues across user discovery and community workflows.</li>
+                    <li>Updated AI onboarding system prompts and verified real-time conversational behavior and message flows using WebSockets.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="web">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">Humm CA</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Consumer Financing &amp; Lending</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-white border border-ink text-ink text-[11px] font-bold whitespace-nowrap">Web</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        Tested 85 lending rule combinations (98% coverage), SQL ledgers, and found 19 interest/amortization calculation bugs.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">19 calc bugs</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">85 rules</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested credit eligibility rules, tiered approvals and promotional interest terms using boundary value analysis and negative testing on amortization schedules.</li>
+                    <li>Verified disbursement balances, installment ledgers and transaction records with SQL.</li>
+                    <li>Found 19 calculation defects in interest and installment logic before release, including 6 that would have caused incorrect customer balances.</li>
+                    <li>Tested 85 lending rule combinations across credit tiers and promotions, covering 98% of approval scenarios.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="security api mobile web">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">NCOG</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Mail, Calendar &amp; Productivity</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-white border border-ink text-ink text-[11px] font-bold whitespace-nowrap">Web &amp; Mobile</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        Email &amp; calendar background sync QA (23 sync bugs found) plus API mailbox/event isolation verification.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">23 sync bugs</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">API Auth</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested email lifecycle, calendar invites, reminders and web-to-mobile background sync.</li>
+                    <li>Found 23 sync defects between web and mobile clients, including duplicate or missing calendar events.</li>
+                    <li>Verified mailbox and calendar access so users could not read other users' mail or events through the API.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="security api web">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">Logo Tech</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">E-Commerce Backend &amp; Orders</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-white border border-ink text-ink text-[11px] font-bold whitespace-nowrap">Web</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        Backend stock, SKU, category mapping, order listing, and checkout price-tampering / order manipulation security tests.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">Stock &amp; SKU</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">Price-Tampering</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested backend e-commerce operations including stock management, catalog &amp; SKU administration, category mapping, and order listing workflows.</li>
+                    <li>Validated checkout and payment integration flows end-to-end across order creation and status updates.</li>
+                    <li>Tested checkout and payment APIs for price tampering and order manipulation, including modifying amounts and quantities in intercepted requests.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="web">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">Automotive Quote Generator</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Car Insurance Quote Calculator</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-white border border-ink text-ink text-[11px] font-bold whitespace-nowrap">Web</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        Car insurance quoting across 240 make, model, year, and mileage combinations, uncovering 16 quote bugs.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">240 combos</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">16 quote bugs</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested a car insurance quoting web application that calculates coverage cost and premiums based on vehicle make, model, manufacturing year, age, kilometers driven (mileage), and eligibility criteria.</li>
+                    <li>Validated pricing and premium calculation rules across 240 make, model, year/age, and mileage combinations, uncovering 16 quote calculation defects before release.</li>
+                </ul>
+            </article>
+
+            <article class="illus-card project-item p-6 flex flex-col justify-between gap-4" data-category="mobile">
+                <div>
+                    <div class="flex items-start justify-between gap-2">
+                        <div>
+                            <h2 class="font-display font-bold text-xl text-ink">CallProof</h2>
+                            <p class="text-xs font-semibold text-slate-600 mt-0.5">Mobile Sales CRM</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-white border border-ink text-ink text-[11px] font-bold whitespace-nowrap">Mobile</span>
+                    </div>
+                    <p class="mt-3 text-sm text-bodyink leading-relaxed">
+                        Mobile sales CRM for team target tracking, customer discovery, leads, appointments, and meeting logs.
+                    </p>
+                    <div class="mt-3 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">Leads &amp; CRM</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white/80 border border-iceborder font-mono text-[11px] font-bold">Meetings</span>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-iceborder font-display text-xs font-bold text-leafdark">View Full Breakdown &rarr;</div>
+                <ul class="hidden">
+                    <li>Tested a mobile sales CRM application where teams connect and collaborate to achieve sales targets.</li>
+                    <li>Validated customer discovery, lead tracking, appointment scheduling, meeting logs, and end-to-end customer activity tracking workflows.</li>
+                </ul>
+            </article>
+        </div>
+    </div>
+</main>
+
+<!-- Interactive Project Detail Modal -->
+<div id="projectModal" class="hidden fixed inset-0 z-50 bg-ink/60 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-ice rounded-2xl max-w-2xl w-full p-7 shadow-2xl border-2 border-ink max-h-[85vh] overflow-y-auto">
+        <div class="flex items-start justify-between gap-4 pb-4 border-b border-iceborder">
+            <div>
+                <h2 id="modalTitle" class="font-display font-bold text-2xl text-ink"></h2>
+                <p id="modalDomain" class="text-xs font-semibold text-slate-600 mt-1"></p>
+            </div>
+            <div class="flex items-center gap-2">
+                <span id="modalTag" class="px-3 py-1 rounded-full bg-mustard border border-ink text-ink text-xs font-bold"></span>
+                <button id="modalClose" type="button" class="w-8 h-8 rounded-full bg-white border-2 border-ink text-ink font-bold hover:bg-coral hover:text-white transition" aria-label="Close modal">&times;</button>
+            </div>
+        </div>
+        <div id="modalMetrics" class="flex flex-wrap gap-2 my-4"></div>
+        <ul id="modalBullets" class="check-list text-sm text-bodyink"></ul>
+    </div>
+</div>
+
+<footer class="border-t border-iceborder bg-icecard/60 py-6">
+    <div class="max-w-[1140px] mx-auto px-6 flex items-center justify-between gap-4 flex-wrap font-display text-sm font-semibold text-bodyink">
+        <span>&copy; 2026 Mahaguru V &bull; Salem, Tamil Nadu (Working in Coimbatore)</span>
+        <div class="flex items-center gap-5">
+            <a href="mailto:mahaguru2003@gmail.com" class="hover:text-ink underline">mahaguru2003@gmail.com</a>
+            <a href="https://www.linkedin.com/in/mahaguru2003?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="hover:text-ink">LinkedIn</a>
+            <a href="https://github.com/Mahaguruv" target="_blank" rel="noopener noreferrer" class="hover:text-ink">GitHub</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

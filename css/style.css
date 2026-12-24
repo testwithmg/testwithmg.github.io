@@ -1,0 +1,166 @@
+/* ==========================================================================
+   Blue, Yellow & Green Illustrated Portfolio — Boosted Color & Glossy Finish
+   ========================================================================== */
+
+:root {
+    --bg-ice: #dce6f7;
+    --card-ice: #d6e2f7;
+    --card-border: #adc0e6;
+    --ink-black: #0d1117;
+    --ink-body: #1e2430;
+    --mustard: #ffb92e;
+    --leaf: #3ea66b;
+    --leaf-dark: #257a4b;
+    --periwinkle: #8fa9e8;
+    --coral: #ff3d68;
+    --sky-arch: #8fd3ee;
+}
+
+body {
+    background-color: var(--bg-ice);
+    background-image:
+        radial-gradient(circle at 12% 10%, rgba(255, 185, 46, 0.14), transparent 36%),
+        radial-gradient(circle at 88% 18%, rgba(62, 166, 107, 0.12), transparent 34%),
+        radial-gradient(circle at 50% 85%, rgba(143, 169, 232, 0.18), transparent 45%);
+    color: var(--ink-black);
+    overflow-x: hidden;
+}
+
+/* Glossy Translucent Ice-Glass Card */
+.illus-card {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.82) 0%, rgba(214, 226, 247, 0.68) 100%);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1.5px solid rgba(255, 255, 255, 0.85);
+    outline: 1px solid var(--card-border);
+    border-radius: 20px;
+    box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.95),
+        0 14px 32px -12px rgba(29, 53, 87, 0.14);
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, outline-color 0.22s ease;
+}
+
+.illus-card:hover {
+    outline-color: #7c97d6;
+    transform: translateY(-2px);
+    box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 1),
+        0 20px 38px -12px rgba(29, 53, 87, 0.20);
+}
+
+/* Glossy Tactile 3D Buttons */
+.btn-3d {
+    position: relative;
+    overflow: hidden;
+    border: 2px solid var(--ink-black);
+    background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.30) 0%, rgba(255, 255, 255, 0.04) 52%, rgba(0, 0, 0, 0.05) 100%);
+    box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.55),
+        0 5px 0 var(--ink-black),
+        0 10px 20px -6px rgba(13, 17, 23, 0.22);
+    transition: transform 0.14s ease, box-shadow 0.14s ease, filter 0.14s ease;
+}
+
+.btn-3d:hover {
+    transform: translateY(-2px);
+    filter: saturate(1.08) brightness(1.03);
+    box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.65),
+        0 7px 0 var(--ink-black),
+        0 14px 24px -6px rgba(13, 17, 23, 0.26);
+}
+
+.btn-3d:active {
+    transform: translateY(3px);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        0 2px 0 var(--ink-black);
+}
+
+/* Glossy Filter Pills */
+.filter-pill {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 4px 10px -4px rgba(29, 53, 87, 0.12);
+}
+
+.filter-pill.active {
+    background-color: var(--mustard);
+    background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0) 60%);
+    color: var(--ink-black);
+    border-color: var(--ink-black);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 3px 0 var(--ink-black);
+}
+
+.is-hidden {
+    display: none !important;
+}
+
+/* Star Rating */
+.star-rating button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #b9c7e3;
+    cursor: pointer;
+    transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.star-rating button.active,
+.star-rating button:hover {
+    color: var(--mustard);
+    transform: scale(1.15);
+}
+
+.testimonial-feedback.error {
+    color: var(--coral);
+}
+
+/* Check List */
+.check-list {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+}
+
+.check-list li {
+    position: relative;
+    padding-left: 20px;
+}
+
+.check-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--leaf);
+    border: 1.5px solid var(--ink-black);
+    box-shadow: 0 0 0 2px rgba(62, 166, 107, 0.18);
+}
+
+/* Smooth Scroll-Reveal Entrance */
+.reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-3d,
+    .reveal {
+        opacity: 1 !important;
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+/* Seamless Transparent Integration for Character PNGs */
+.char-blend {
+    filter: drop-shadow(0 14px 24px rgba(29, 53, 87, 0.12));
+}

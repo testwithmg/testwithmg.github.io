@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio | Mahaguru V — Software Test Engineer</title>
+    <meta name="description" content="Illustrated portfolio of Mahaguru V — Software Test Engineer specializing in QA, Security, API, Performance, and Voice-AI Testing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ice: '#e3eaf5',
+                        icecard: '#dae3f3',
+                        iceborder: '#b9c7e3',
+                        ink: '#0d1117',
+                        bodyink: '#1e2430',
+                        mustard: '#f3b73f',
+                        leaf: '#4e9f6e',
+                        leafdark: '#2e7d4f',
+                        periwinkle: '#9fb6e8',
+                        coral: '#e63956',
+                        skyarch: '#9ad4ec'
+                    },
+                    fontFamily: {
+                        display: ['Fredoka', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans text-ink bg-ice min-h-screen flex flex-col antialiased">
+
+<!-- Clean Editorial Navbar -->
+<header class="sticky top-0 z-50 h-[70px] bg-ice/90 backdrop-blur-md border-b border-iceborder">
+    <div class="max-w-[1140px] mx-auto px-6 h-full flex items-center justify-between gap-4">
+        <a href="index.html" class="inline-flex items-center gap-2.5 font-display font-bold text-lg tracking-tight text-ink">
+            <span class="w-3.5 h-3.5 rounded-full bg-mustard border-2 border-ink inline-block"></span>
+            <span>Mahaguru V</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary">
+            <a href="index.html" aria-current="page" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold bg-mustard text-ink border-2 border-ink">Home</a>
+            <a href="about.html" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold text-bodyink hover:bg-icecard transition">About</a>
+            <a href="resume.html" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold text-bodyink hover:bg-icecard transition">Experience</a>
+            <a href="projects.html" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold text-bodyink hover:bg-icecard transition">Projects</a>
+            <a href="testimonials.html" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold text-bodyink hover:bg-icecard transition">Testimonials</a>
+            <a href="contact.html" class="px-3.5 py-1.5 rounded-full font-display text-sm font-semibold text-bodyink hover:bg-icecard transition">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+            <a href="contact.html" class="hidden lg:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-coral text-white font-display text-xs font-bold tracking-wide uppercase btn-3d">
+                Contact Me
+            </a>
+            <button id="navToggle" class="lg:hidden w-10 h-10 rounded-xl border-2 border-ink bg-white text-ink flex flex-col items-center justify-center gap-1.5" aria-label="Open menu" aria-controls="mobileDrawer" aria-expanded="false">
+                <span class="w-4 h-0.5 bg-current rounded"></span>
+                <span class="w-4 h-0.5 bg-current rounded"></span>
+                <span class="w-4 h-0.5 bg-current rounded"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<div id="mobileDrawer" class="hidden fixed top-[70px] left-0 right-0 bg-ice border-b-2 border-iceborder px-6 py-4 shadow-xl z-40 flex-col gap-1.5" role="navigation" aria-label="Mobile Navigation">
+    <a href="index.html" aria-current="page" class="px-4 py-2 rounded-xl font-display text-sm font-semibold bg-mustard border-2 border-ink text-ink">Home</a>
+    <a href="about.html" class="px-4 py-2 rounded-xl font-display text-sm font-semibold text-bodyink">About</a>
+    <a href="resume.html" class="px-4 py-2 rounded-xl font-display text-sm font-semibold text-bodyink">Experience</a>
+    <a href="projects.html" class="px-4 py-2 rounded-xl font-display text-sm font-semibold text-bodyink">Projects</a>
+    <a href="testimonials.html" class="px-4 py-2 rounded-xl font-display text-sm font-semibold text-bodyink">Testimonials</a>
+    <a href="contact.html" class="px-4 py-2 rounded-xl font-display text-sm font-semibold text-bodyink">Contact</a>
+</div>
+
+<main class="flex-1">
+    <!-- SLIDE 1: EXACT "PORT FOLIO" COVER WITH YELLOW BLOB, ARCHED SKY WINDOW & ILLUSTRATED CHARACTER -->
+    <section class="relative overflow-hidden py-12 lg:py-16">
+        <!-- Top-Left Organic Mustard Blob (Exact PDF Slide 1) -->
+        <svg class="pointer-events-none absolute -top-10 -left-12 w-64 h-64 text-mustard opacity-95" viewBox="0 0 200 200" aria-hidden="true">
+            <path fill="currentColor" d="M35,-58C48,-46,62,-36,68,-21C74,-6,72,14,63,31C54,48,38,61,20,66C2,71,-18,68,-35,58C-52,48,-66,31,-71,11C-76,-9,-72,-32,-59,-47C-46,-62,-23,-70,-4,-65C15,-60,22,-70,35,-58Z" transform="translate(100 100)"/>
+        </svg>
+
+        <div class="relative z-10 max-w-[1140px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <!-- Left: Stacked "Port / folio" with Doodle Checklist 'o' + By: Mahaguru V -->
+            <div class="lg:col-span-6">
+                <div class="font-display font-bold text-ink select-none leading-[0.92]">
+                    <div class="flex items-center text-[4.5rem] sm:text-[6rem] lg:text-[6.8rem] tracking-tight">
+                        <span>P</span>
+                        <!-- Doodle Checklist replacing 'o' (Exact PDF Slide 1 motif) -->
+                        <span class="inline-flex items-center justify-center mx-1 w-[4.2rem] h-[4.2rem] sm:w-[5.2rem] sm:h-[5.2rem] rounded-full bg-mustard border-[3.5px] border-ink shadow-[0_5px_0_#0d1117] relative -top-1">
+                            <svg class="w-10 h-10 sm:w-12 sm:h-12" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                                <rect x="10" y="7" width="28" height="34" rx="4" fill="#e3eaf5" stroke="#0d1117" stroke-width="3" transform="rotate(-5 24 24)"/>
+                                <rect x="15" y="14" width="5" height="5" rx="1" fill="#e63956" stroke="#0d1117" stroke-width="2"/>
+                                <line x1="23" y1="16.5" x2="33" y2="16.5" stroke="#0d1117" stroke-width="2.5" stroke-linecap="round"/>
+                                <rect x="15" y="22" width="5" height="5" rx="1" fill="#f3b73f" stroke="#0d1117" stroke-width="2"/>
+                                <line x1="23" y1="24.5" x2="33" y2="24.5" stroke="#0d1117" stroke-width="2.5" stroke-linecap="round"/>
+                                <rect x="15" y="30" width="5" height="5" rx="1" fill="#4e9f6e" stroke="#0d1117" stroke-width="2"/>
+                                <line x1="23" y1="32.5" x2="33" y2="32.5" stroke="#0d1117" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </span>
+                        <span>rt</span>
+                    </div>
+                    <div class="text-[4.5rem] sm:text-[6rem] lg:text-[6.8rem] tracking-tight">
+                        folio
+                    </div>
+                </div>
+
+                <p class="mt-4 font-sans text-lg sm:text-xl tracking-[0.18em] text-bodyink font-medium">
+                    By: Mahaguru V
+                </p>
+                <p class="mt-3 text-sm sm:text-base text-slate-600 max-w-md">
+                    Software Test Engineer &bull; Healthcare, API Security, JMeter Performance &amp; Voice-AI Red-Teaming at App Innovation Technologies Pvt Ltd.
+                </p>
+
+                <div class="mt-7 flex flex-wrap gap-3.5">
+                    <a href="projects.html" class="px-5 py-3 rounded-xl bg-mustard text-ink font-display text-sm font-bold btn-3d">
+                        View 12 Projects
+                    </a>
+                    <a href="contact.html" class="px-5 py-3 rounded-xl bg-white text-ink font-display text-sm font-bold btn-3d">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right: AI-Illustrated Character of Mahaguru V at Laptop (Seamless Blend) -->
+            <div class="lg:col-span-6 flex justify-center">
+                <div class="w-full max-w-[520px]">
+                    <img src="images/char-hero-desk.png" alt="Mahaguru V — Illustrated Character at Laptop" class="char-blend w-full h-auto block">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 2: LIST OF CONTENTS WITH WAVING CHARACTER -->
+    <section class="reveal relative py-14 border-t border-iceborder/70">
+        <div class="max-w-[1140px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="w-full max-w-[440px]">
+                    <img src="images/char-wave-phone.png" alt="Mahaguru V — Waving with Smartphone" class="char-blend w-full h-auto block">
+                </div>
+            </div>
+
+            <div class="lg:col-span-7">
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-ink mb-6">List of Contents</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <a href="about.html" class="illus-card px-4 py-3 flex items-center gap-3 hover:-translate-y-0.5">
+                        <span class="text-xl">&#9758;</span>
+                        <span class="font-display font-semibold text-base text-ink">Introduction &amp; About</span>
+                    </a>
+                    <a href="resume.html" class="illus-card px-4 py-3 flex items-center gap-3 hover:-translate-y-0.5">
+                        <span class="text-xl">&#9758;</span>
+                        <span class="font-display font-semibold text-base text-ink">Work Experience</span>
+                    </a>
+                    <a href="resume.html#skills" class="illus-card px-4 py-3 flex items-center gap-3 hover:-translate-y-0.5">
+                        <span class="text-xl">&#9758;</span>
+                        <span class="font-display font-semibold text-base text-ink">Technical Skills</span>
+                    </a>
+                    <a href="projects.html" class="illus-card px-4 py-3 flex items-center gap-3 hover:-translate-y-0.5">
+                        <span class="text-xl">&#9758;</span>
+                        <span class="font-display font-semibold text-base text-ink">Professional Projects (12)</span>
+                    </a>
+                    <a href="testimonials.html" class="illus-card px-4 py-3 flex items-center gap-3 hover:-translate-y-0.5">
+                        <span class="text-xl">&#9758;</span>
+                        <span class="font-display font-semibold text-base text-ink">Testimonials</span>
+                    </a>
+                    <a href="contact.html" class="illus-card px-4 py-3 flex items-center gap-3 hover:-translate-y-0.5">
+                        <span class="text-xl">&#9758;</span>
+                        <span class="font-display font-semibold text-base text-ink">Contact</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 8 STYLE: FEATURED PROJECTS -->
+    <section class="reveal relative py-14 border-t border-iceborder/70">
+        <div class="max-w-[1140px] mx-auto px-6">
+            <div class="flex items-end justify-between gap-4 flex-wrap mb-10">
+                <div>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl text-ink">Professional Projects</h2>
+                    <p class="mt-1 text-sm text-slate-600">Featured highlights — explore all 12 on the Projects page.</p>
+                </div>
+                <a href="projects.html" class="px-4 py-2 rounded-xl bg-mustard text-ink font-display text-xs font-bold uppercase btn-3d">All 12 Projects &rarr;</a>
+            </div>
+
+            <div class="perspective-stage grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <article class="tilt-3d illus-card p-6 flex flex-col gap-3">
+                    <div class="tilt-layer-sm flex items-center justify-between gap-2">
+                        <span class="px-3 py-1 rounded-full bg-mustard border border-ink font-mono text-xs font-bold">VOICE AI</span>
+                        <span class="font-mono text-xs font-bold text-leafdark">126 Scenarios</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-ink">Power Connect</h3>
+                    <p class="text-sm text-bodyink leading-relaxed">
+                        Playwright + WebAudio Voice-AI red-teaming &amp; 5-level aggressive caller simulator for Pinellas County Utilities with token optimization (12,095 &rarr; 8,000) and 69 unit tests.
+                    </p>
+                </article>
+
+                <article class="tilt-3d illus-card p-6 flex flex-col gap-3">
+                    <div class="tilt-layer-sm flex items-center justify-between gap-2">
+                        <span class="px-3 py-1 rounded-full bg-coral text-white border border-ink font-mono text-xs font-bold">SECURITY</span>
+                        <span class="font-mono text-xs font-bold text-ink">100+ Bugs</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-ink">TeleMEDix</h3>
+                    <p class="text-sm text-bodyink leading-relaxed">
+                        Telehealth mobile &amp; REST API (15+ controllers) audited with Burp Suite, OWASP ZAP, static APK analysis, and automated with Appium/TestNG POM.
+                    </p>
+                </article>
+
+                <article class="tilt-3d illus-card p-6 flex flex-col gap-3">
+                    <div class="tilt-layer-sm flex items-center justify-between gap-2">
+                        <span class="px-3 py-1 rounded-full bg-leaf text-white border border-ink font-mono text-xs font-bold">PERFORMANCE</span>
+                        <span class="font-mono text-xs font-bold text-ink">380 ms p95</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-ink">Addvelinc &amp; DAAA</h3>
+                    <p class="text-sm text-bodyink leading-relaxed">
+                        Healthcare web &amp; senior care mobile apps: closed 38 PHI/access-control defects (-32% leakage) and cut JMeter p95 latency from 1,850 ms to 380 ms.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE QA DOMAIN EXPLORER -->
+    <section class="reveal py-12 border-t border-iceborder/70">
+        <div class="max-w-[1140px] mx-auto px-6">
+            <div id="qaConsole" class="illus-card p-6">
+                <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-iceborder">
+                    <div>
+                        <p class="font-mono text-xs font-bold text-leafdark uppercase">Interactive QA Explorer</p>
+                        <h2 class="font-display font-bold text-2xl text-ink">Select a Testing Domain</h2>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <button type="button" data-console-tab="voice" class="px-3.5 py-1.5 rounded-full bg-mustard border-2 border-ink text-ink font-display text-xs font-bold cursor-pointer">Voice AI</button>
+                        <button type="button" data-console-tab="security" class="px-3.5 py-1.5 rounded-full bg-white border border-iceborder text-bodyink font-display text-xs font-bold cursor-pointer">OWASP Security</button>
+                        <button type="button" data-console-tab="perf" class="px-3.5 py-1.5 rounded-full bg-white border border-iceborder text-bodyink font-display text-xs font-bold cursor-pointer">JMeter Load</button>
+                        <button type="button" data-console-tab="phi" class="px-3.5 py-1.5 rounded-full bg-white border border-iceborder text-bodyink font-display text-xs font-bold cursor-pointer">Healthcare PHI</button>
+                    </div>
+                </div>
+
+                <div data-console-panel="voice" class="pt-5 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="md:col-span-2 text-sm text-bodyink leading-relaxed">
+                        <strong>Power Connect (Pinellas County Utilities):</strong> Live multi-turn WebRTC voice calls via Playwright + WebAudio across 126 scenarios (bilingual EN/ES, group interruptions, 5-level aggression) with dual Compliance &amp; 7-Criteria Naturalness evaluators.
+                    </div>
+                    <div class="rounded-xl bg-white/80 border border-iceborder p-4 font-mono text-xs space-y-1 text-ink">
+                        <div>&gt; scenarios: 126</div>
+                        <div>&gt; unit_tests: 69 passing</div>
+                        <div>&gt; tokens: 12,095 &rarr; 8,000</div>
+                    </div>
+                </div>
+
+                <div data-console-panel="security" class="hidden pt-5 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="md:col-span-2 text-sm text-bodyink leading-relaxed">
+                        <strong>Burp Suite, OWASP ZAP &amp; Snyk:</strong> Intercepting and modifying requests to uncover IDOR/BOLA, broken authentication, unauthenticated admin endpoints, SQLi/XSS, JWT tampering, checkout price manipulation, and static APK flaws.
+                    </div>
+                    <div class="rounded-xl bg-white/80 border border-iceborder p-4 font-mono text-xs space-y-1 text-ink">
+                        <div>&gt; standard: OWASP API Top 10</div>
+                        <div>&gt; mobile: Static APK + FLAG_SECURE</div>
+                        <div>&gt; sast: Snyk triage</div>
+                    </div>
+                </div>
+
+                <div data-console-panel="perf" class="hidden pt-5 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="md:col-span-2 text-sm text-bodyink leading-relaxed">
+                        <strong>Apache JMeter Load &amp; Stress Testing:</strong> Cut Addvelinc patient-record p95 latency from 1,850 ms to 380 ms at 1,200 concurrent users, and kept Actavivo messaging/live-scoring under 450 ms at 2,500 concurrent users.
+                    </div>
+                    <div class="rounded-xl bg-white/80 border border-iceborder p-4 font-mono text-xs space-y-1 text-ink">
+                        <div>&gt; addvelinc: 1,850ms &rarr; 380ms</div>
+                        <div>&gt; actavivo: 2,500 concurrent</div>
+                        <div>&gt; bottlenecks_fixed: 7</div>
+                    </div>
+                </div>
+
+                <div data-console-panel="phi" class="hidden pt-5 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="md:col-span-2 text-sm text-bodyink leading-relaxed">
+                        <strong>Healthcare PHI Protection:</strong> Verified strict RBAC across doctors, nurses, admins, and caregivers so patient health data never leaks in API responses, error payloads, client storage, or logs—closing 38 PHI defects before go-live.
+                    </div>
+                    <div class="rounded-xl bg-white/80 border border-iceborder p-4 font-mono text-xs space-y-1 text-ink">
+                        <div>&gt; phi_defects: 38 closed</div>
+                        <div>&gt; high_critical: 11 resolved</div>
+                        <div>&gt; leakage_drop: -32%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="border-t border-iceborder bg-icecard/60 py-6">
+    <div class="max-w-[1140px] mx-auto px-6 flex items-center justify-between gap-4 flex-wrap font-display text-sm font-semibold text-bodyink">
+        <span>&copy; 2026 Mahaguru V &bull; Salem, Tamil Nadu (Working in Coimbatore)</span>
+        <div class="flex items-center gap-5">
+            <a href="mailto:mahaguru2003@gmail.com" class="hover:text-ink underline">mahaguru2003@gmail.com</a>
+            <a href="https://www.linkedin.com/in/mahaguru2003?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="hover:text-ink">LinkedIn</a>
+            <a href="https://github.com/Mahaguruv" target="_blank" rel="noopener noreferrer" class="hover:text-ink">GitHub</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
